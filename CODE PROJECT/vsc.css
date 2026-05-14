@@ -1,0 +1,254 @@
+
+/* Reset & Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e1e;
+    color: #cccccc;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    font-size: 13px;
+}
+
+/* 1. Title Bar */
+.title-bar {
+    background-color: #3c3c3c;
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    color: #cccccc;
+}
+
+.menu-items .menu-btn {
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+.menu-items .menu-btn:hover {
+    background-color: #505050;
+    border-radius: 4px;
+}
+
+.app-title {
+    font-size: 12px;
+    color: #a6a6a6;
+}
+
+.window-controls .control-btn {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.window-controls .control-btn:hover {
+    background-color: #505050;
+}
+
+.window-controls .close-btn:hover {
+    background-color: #e81123;
+    color: white;
+}
+
+/* Layout Wrapper */
+.main-container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* 2. Activity Bar */
+.activity-bar {
+    background-color: #333333;
+    width: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.activity-btn {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: #858585;
+    cursor: pointer;
+    position: relative;
+}
+
+.activity-btn:hover {
+    color: #ffffff;
+}
+
+.activity-btn.active {
+    color: #ffffff;
+    border-left: 2px solid #007acc;
+}
+
+/* 3. Sidebar (Explorer) */
+.sidebar {
+    background-color: #252526;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #3c3c3c;
+}
+
+.sidebar-header {
+    padding: 10px 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    display: flex;
+    justify-content: space-between;
+    color: #bbbbbb;
+}
+
+.section-title {
+    padding: 5px 8px;
+    font-weight: bold;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #383838;
+}
+
+.file-list {
+    list-style: none;
+    padding: 5px 0;
+}
+
+.file-list li {
+    padding: 4px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.file-list li:hover {
+    background-color: #2a2d2e;
+}
+
+.file-list li.active-file {
+    background-color: #37373d;
+    color: #ffffff;
+}
+
+/* 4. Editor Area */
+.editor-area {
+    flex: 1;
+    background-color: #1e1e1e;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Tabs */
+.tabs-container {
+    background-color: #2d2d2d;
+    display: flex;
+    height: 35px;
+}
+
+.tab {
+    background-color: #2d2d2d;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-right: 1px solid #252526;
+    cursor: pointer;
+    color: #969696;
+}
+
+.tab.active {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-top: 1px solid #007acc;
+}
+
+.close-tab {
+    font-size: 11px;
+    visibility: hidden;
+}
+
+.tab:hover .close-tab {
+    visibility: visible;
+}
+
+/* Code Window */
+.code-container {
+    display: flex;
+    flex: 1;
+    padding: 10px 0;
+    font-family: 'Consolas', 'Courier New', Courier, monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-y: auto;
+}
+
+.line-numbers {
+    width: 45px;
+    text-align: right;
+    padding-right: 15px;
+    color: #858585;
+    display: flex;
+    flex-direction: column;
+}
+
+.code-lines {
+    flex: 1;
+    color: #d4d4d4;
+    white-space: pre;
+}
+
+/* Simple Syntax Highlighting Mockup */
+.tag { color: #569cd6; }       /* Blue HTML tags */
+.attr { color: #9cdcfe; }      /* Light blue attributes */
+.string { color: #ce9178; }    /* Terracotta strings */
+
+/* 5. Status Bar */
+.status-bar {
+    background-color: #007acc;
+    color: #ffffff;
+    height: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8px;
+    font-size: 12px;
+}
+
+.status-left, .status-right {
+    display: flex;
+    align-items: center;
+}
+
+.status-item {
+    padding: 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 22px;
+    cursor: pointer;
+}
+
+.status-item:hover {
+    background-color: #1f8ad2;
+}
+
+.branch {
+    background-color: #1f8ad2;
+}
